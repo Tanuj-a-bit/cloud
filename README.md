@@ -1,3 +1,14 @@
+---
+title: Clinical Translation
+emoji: 🏥
+colorFrom: green
+colorTo: emerald
+sdk: streamlit
+sdk_version: 1.35.0
+app_file: ui/app.py
+pinned: false
+---
+
 # Domain Adaptation for Healthcare Text using NLP (Bilingual English ↔ Kannada)
 
 MedScribe AI is a multi-agent domain-adapted NLP system built to parse unstructured English or Kannada Clinical/EHR notes, extract key medical entities (using ClinicalBERT architectures), cross-reference with a Kannada Medical Dictionary, and construct side-by-side bilingual discharge summaries.
