@@ -16,3 +16,4 @@ matplotlib
 pyyaml
 python-dotenv
 pdfplumber
+deep-translator
